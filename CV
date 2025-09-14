@@ -1,0 +1,256 @@
+
+\documentclass[a4paper,8pt]{article}
+
+\usepackage{parskip} 
+\usepackage{hologo}
+\usepackage{fontspec}
+
+%other packages for formatting
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[scale=0.9, top=.4in, bottom=.4in]{geometry}
+
+%tabularx environment
+\usepackage{tabularx}
+
+%for lists within experience section
+\usepackage{enumitem}
+
+% centered version of 'X' col. type
+\newcolumntype{C}{>{\centering\arraybackslash}X} 
+
+%to prevent spillover of tabular into next pages
+\usepackage{supertabular}
+\usepackage{tabularx}
+\newlength{\fullcollw}
+\setlength{\fullcollw}{0.42\textwidth}
+
+%custom \section
+\usepackage{titlesec}				
+\usepackage{multicol}
+\usepackage{multirow}
+
+%CV Sections inspired by: 
+%http://stefano.italians.nl/archives/26
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{1pt}{2pt}{2pt}
+
+%for publications
+\usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
+
+%Setup hyperref package, and colours for links
+\usepackage[unicode, draft=false]{hyperref}
+\color[HTML]{110223}%{1C033C}
+\addbibresource{citations.bib}
+\setlength\bibitemsep{1em}
+
+%for social icons
+\usepackage{fontawesome5}
+% \usepackage{times}
+
+% For underline
+\usepackage[normalem]{ulem}
+
+\setmainfont{Arial}  
+
+\begin{document}
+
+% non-numbered pages
+\pagestyle{empty} 
+
+\begin{tabularx}{\linewidth}{@{} C @{}}
+
+\Huge{Akash Raj} \\[1pt]
+\vspace{1pt}
+\end{tabularx}
+\vspace{1pt}
+\begin{tabularx}{\linewidth}{@{} C @{} C @{} C}
+{{\raisebox{-0.05\height}{\faEnvelope} akashrajk1@gmail.com}} 
+{{\raisebox{-0.05\height}{\faMobile} +44 7394413632}} 
+{{\href{https://www.linkedin.com/in/-akashraj-}{\raisebox{-0.05\height}
+{\faLinkedin} https://www.linkedin.com/in/-akashraj-}}}
+\end{tabularx}
+\begin{center}
+\href{https://akash-raj2003.github.io/portfolio/}{\raisebox{-0.05\height}
+{\faMobile Portfolio website : https://akash-raj2003.github.io/portfolio/}}
+\end{center}
+%PROFILE
+\section{\textbf{PROFILE}}
+\vspace{5pt}
+I'm a 4\textsuperscript{th} year integrated master's Electronics and Computer Systems Engineering student studying in Loughborough University. I love learning new skills and have a desire to apply my understanding of electronic circuits and computer languages to industrial projects and businesses.
+
+\vspace{5pt}
+%EDUCATION
+\section{\textbf{EDUCATION}}
+\vspace{5pt}
+\begin{tabularx}{\linewidth}{ @{}l r@{}}
+\textbf{LOUGHBOROUGH UNIVERSITY} \hfill \textbf{(2022 - 2026)} \\[4pt]
+\textbf{Electronic and Computer Systems Engineering (Integrated Masters)}\\[4pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep, after=\strut, leftmargin=1em, itemsep=2pt]
+        \item Modules (year 1) : Electronic circuits, AC circuit analysis, Digital Systems, Programming and Software Engineering,\\ Core Mathematics, Electrical Science, Industrial Group Project.
+        \item Achieved a \textbf{first} in Year 1.
+        \\
+        \item Modules (year 2) : Embedded Systems Programming, Electronics, Computer Architecture, Communications, Robotics Project Design and Management, Advanced Mathematics 1, Advanced Mathematics 2. 
+        \item Achieved a \textbf{first} in Year 2.
+        \\
+        \item Modules (year 3) : Cybersecurity for embedded systems, Deployment of machine learning inference models, electronic system design with FPGAs, Embedded system design and implementation, engineering management: finance, law and quality, state space control. 
+        \item Achieved \textbf{2:1} in Year 3.
+        \vspace{5pt}
+    \end{itemize}
+\end{minipage}
+\\[4pt]
+\textbf{PARAMEKKAVU VIDYA MANDIR} \hfill \textbf{(2016-2022)}\\[4pt]
+\vspace{5pt}
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep, after=\strut, leftmargin=1em, itemsep=2pt]
+        \item \textbf{All India Senior School Certificate Examination (AISSCE)-} Achieved an average of \textbf{92.4\%} (Physics-95\%,Computer Science-94\%,Mathematics-90\%).
+        \item \textbf{Grade 11-} Achieved an average of \textbf{94.2\%} (Physics-98\%,Mathematics-97\%,Computer Science-97\%).
+        \item \textbf{All India Secondary School Examination (AISSE)-} Achieved an average of \textbf{91.8\%}.     
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+\\
+
+% ACADEMIC PROJECTS
+\section{\textbf{ACADEMIC PROJECTS}}
+\vspace{5pt}
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+        \item Developed and built a prototype for a fleet vehicle system for campus transportation as part of the third year individual project using computer vision to detect traffic lights and lanes as well as a private server for multiple vehicles to communicate with one another.
+        \item Developed a \textbf{line-following delivery bot} with \textbf{collision avoidance skills} as a six-person team.
+        \item Our four-person team used \textbf{C} to program the microphones and ultrasonic sensor and \textbf{Python} to program the camera to \textbf{build a robot} that responds and moves in the direction of to musical cues. 
+        \item Programmed the \textbf{STM32F3} board to accept user input and do tasks accordingly.
+        \item Utilised \textbf{Assembly programming} to devise a solution for the "trapping rainwater problem," demonstrating the capacity of a specific structure to retain units of water effectively.
+        \item Made a program in \textbf{python} that \textbf{scraped the Play Store} to retrieve data (Such as app name, average stars, downloads, reviews, company name, email, etc) from hundreds of apps. 
+        \item \textbf{Collaborated} as a group of six to enhance the university building's lecture hall sensor systems.
+        \item \textbf{Simulated} a virtual pizza delivery environment in \textbf{Python} using \textbf{object-oriented programming} to pick up, transport, deliver pizza, and charge delivery robots.
+        \item Utilising JK flip-flops on \textbf{MultiSim}, I created a virtual seven-segment display of my student ID number.
+        \item Created a coin-operated virtual coffee machine on \textbf{MultiSim} by encoding \textbf{Karnaugh Maps} for implementation.
+        \item Utilised \textbf{Matlab's} signals transformation tools to replicate the behaviour of RLC circuits.
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+
+\vspace{5pt}
+
+%SKILLS
+\section{\textbf{SKILLS}}
+\vspace{5pt}
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+        \item Programming languages such as \textbf{Python}(Advanced), \textbf{C/C++}(Advanced), \textbf{SQL}(intermediate), \\ \textbf{Assembly}(intermediate), \textbf{Linux}(Beginner), \textbf{VHDL}(Beginner), \textbf{Verilog}(Beginner)  and \textbf{Rust}(Beginner).
+        \item \textbf{CAD}, \textbf{HTML}, \textbf{CSS}, \textbf{LaTeX}, \textbf{MS Word}, \textbf{MS Excel} and \textbf{MS PowerPoint}.
+        \item \textbf{Trilingual} (proficient in Hindi and Malayalam).
+    \end{itemize}
+\end{minipage}
+
+\vspace{5pt}
+
+
+%EXPERIENCE
+\section{\textbf{VOLUNTEERING/ WORK EXPERIENCE}}
+\vspace{5pt}
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Events officer | International Students Network} \hfill \textbf{(Sept 2024 - Present)} \\[4pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+    \item \textbf{Planned and Organised} events and activities for international students in Loughborough university, fostering an inclusive and welcoming environment.
+        \item \textbf{Created opportunities} for students to connect and build friendships through social, cultural and networking events.
+        \item \textbf {Collaborated} with fellow team members to ensure events were executed smoothly.
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+\vspace{5pt}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Website and Automation Developer | Editors For a Better World (Non-Profit Organization)} \hfill \textbf{(Dec 2024 - Present)} \\[4pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+        \item \textbf {Designed, developed, and maintained} a responsive and user-friendly website for a socially conscious non-profit 
+        organisation providing video editing and design resources.
+        \item \textbf{Created a bot} that tracks the workflow and tasks for the organisation, increasing transparency and efficiency.
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+\vspace{5pt}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Research Intern | Loughborough University} \hfill \textbf{(June 2024 - Sept 2024)} \\[4pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+        \item  Worked as part of a multidisciplinary team conducting experiments and integrating hardware and software innovations.
+        \item \textbf{Developed and Optimised Sensor Technology}: Contributed to the research and development of sensors for detecting frailty in the elderly, enhancing their efficiency and functionality.
+        \item  \textbf{Created a private network} for sensor operations, ensuring data privacy and reliability compared to its previous public network setup.
+        \item  Improved the user interface for the sensor system, making it more accessible and user-friendly.
+        \item \textbf{Utilised MQTT servers} to enable efficient communication and data transfer between devices, showcasing Internet of Things (IoT) expertise.
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+\vspace{5pt}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Badminton Activator } \hfill \textbf{(Sept 2023 - June 2024)} \\[4pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+    \item \textbf{Organised} and oversaw bi-weekly badminton sessions for 70 students, implementing meticulous organizational strategies.
+        \item Cultivated a secure and inclusive environment, fostering social interactions among participants while facilitating their personal and competitive growth in the game.
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+\vspace{5pt}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Wolfson School Student Ambassador } \hfill \textbf{(Nov 2023 - June 2024)} \\[4pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+    \item \textbf{Guided} groups of up to 15 people on university tours on open days, showing them to the campus buildings and facilities.
+    \item Engaged with prospective students and their parents during university open days.
+    \item \textbf{Shared insights} about university life while addressing inquiries.
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+
+\vspace{5pt}
+
+%AWARDS AND CERTIFICATION
+\section{\textbf{AWARDS AND CERTIFICATIONS}}
+\vspace{5pt}
+\textbf{Encode Club AI Hackathon} \hfill \textbf{(Mar 2024)} \\[4pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+        \item Achieved \textbf{second place} in one of the categories in  the 2024 Encode Club AI Hackathon, a competition held in Canary Wharf.
+        \item Category was set by Cambridge University AI Ethics Society for proficiency in identifying algorithmic biases within a Harry Potter-inspired annual income prediction dataset.
+        \item Displayed proficiency in both AI modeling and ethical awareness, as evidenced by successful participation in the competition.     
+        \vspace{5pt}
+    \end{itemize}
+\end{minipage}
+
+\textbf{Udemy Course} \hfill \textbf{(Jan 2024 - Mar 2024)} \\[4pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+    \item Completed a course on "Python programming for \textbf{Machine Learning} and \textbf{Data Analytics}" .
+    \item Learnt about Python basics for Machine Learning, Artificial neural networks, Naive Bayers Classifiers, Linear and Logistic regression, and introduction to K-Means clustering.
+   \end{itemize}
+\end{minipage}
+
+\vspace{5pt}
+
+% INTERESTs
+\section{\textbf{INTERESTS}}
+\vspace{5pt}
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt]
+        \item I enjoy \textbf{social sports} because it allows me to meet new people and form friendships.
+        \item Part of the Loughborough University's badminton league.
+        \item Playing the piano.
+        \item Exploring diverse cultures through travel.
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+\begin{center} \textbf{References available upon request} \end{center}
+
+\end{document}
